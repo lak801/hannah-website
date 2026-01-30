@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-purple: #5E4B56;
+  --color-green: #264027;
+  --color-blue: #086788;
+  --color-pink: #CC998D;
+  --color-gray: #A8C7BB;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background-gray);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
